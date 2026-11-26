@@ -1,0 +1,13 @@
+date,item,category,price
+2026-01-01,Milk,Dairy,60.0
+2026-02-01,Milk,Dairy,60.0
+2026-03-01,Milk,Dairy,62.0
+2026-04-01,Milk,Dairy,64.0
+2026-01-01,Onion,Vegetables,30.0
+2026-02-01,Onion,Vegetables,35.0
+2026-03-01,Onion,Vegetables,40.0
+2026-04-01,Onion,Vegetables,35.0
+2026-01-01,Rice,Grains,50.0
+2026-02-01,Rice,Grains,51.0
+2026-03-01,Rice,Grains,52.0
+2026-04-01,Rice,Grains,54.0
